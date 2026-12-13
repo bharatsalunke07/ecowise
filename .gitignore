@@ -1,0 +1,86 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Django
+db.sqlite3
+staticfiles/
+local_settings.py
+
+# Environment Variables and Secrets
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Media and User Uploads
+# ==============================
+backend/media/
+media/
+
+# ==============================
+# AI Model Training
+# ==============================
+runs/
+wandb/
+*.onnx
+*.engine
+
+# Keep the trained project model available in Git
+!backend/detection/ml_models/
+!backend/detection/ml_models/waste_detector.pt
+
+# Dataset files
+dataset/
+datasets/
+dataset_source/
+dataset_processed/
+dataset_processed_v2/
+
+# ==============================
+# Node.js / React
+# ==============================
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Environment files
+.npm/
+
+# ==============================
+# IDE and Editor
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Temporary Files
+# ==============================
+*.tmp
+*.bak
+*.swp
+
+# Dataset preview images
+backend/dataset_preview/
+backend/dataset_preview_v2/
+
+# Original pretrained YOLO model
+backend/yolo11n.pt

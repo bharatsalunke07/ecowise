@@ -1,0 +1,20 @@
+
+# Django Framework
+Django==5.2.20
+djangorestframework
+django-cors-headers
+
+# PostgreSQL Database
+psycopg[binary]==3.3.4
+
+# Authentication
+djangorestframework-simplejwt
+
+# Image Processing
+Pillow
+python-dotenv
+
+# AI and Object Detection
+ultralytics==8.4.231
+torch
+torchvision
